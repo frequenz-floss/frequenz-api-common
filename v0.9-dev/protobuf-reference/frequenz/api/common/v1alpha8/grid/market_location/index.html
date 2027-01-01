@@ -12086,18 +12086,18 @@ hyphens, prefixes).</p>
 <p>!!! example &#34;Example values for different markets&#34;
     The following examples illustrate how the fields may be populated for
     different jurisdictions:</p>
-<div class="language-text highlight"><pre><span></span><code>| Market:Type     | Official ID         | Normalized Value
-| --------------- | ------------------- | -----------------------------
-| DE:MALO_ID      | &amp;#34;12345678901&amp;#34;     | &amp;#34;12345678901&amp;#34;
-| UK:MPAN         | &amp;#34;18 1066 1234 567 8901 234&amp;#34; | &amp;#34;18106612345678901234&amp;#34;
-| US_ERCOT:ESI_ID | &amp;#34;10443720000012345&amp;#34; | &amp;#34;10443720000012345&amp;#34;
-| AU:NMI          | &amp;#34;NEM12-03456-A&amp;#34;     | &amp;#34;NEM1203456A&amp;#34;
-
-In each case, `value` preserves the original format as provided by the
-market operator, while `normalized_value` is an implementation-specific
-cleaned representation suitable for validation, indexing, and
-comparisons.
-</code></pre></div>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>| Market:Type     | Official ID         | Normalized Value
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>| --------------- | ------------------- | -----------------------------
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>| DE:MALO_ID      | &amp;#34;12345678901&amp;#34;     | &amp;#34;12345678901&amp;#34;
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>| UK:MPAN         | &amp;#34;18 1066 1234 567 8901 234&amp;#34; | &amp;#34;18106612345678901234&amp;#34;
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>| US_ERCOT:ESI_ID | &amp;#34;10443720000012345&amp;#34; | &amp;#34;10443720000012345&amp;#34;
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>| AU:NMI          | &amp;#34;NEM12-03456-A&amp;#34;     | &amp;#34;NEM1203456A&amp;#34;
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>In each case, `value` preserves the original format as provided by the
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>market operator, while `normalized_value` is an implementation-specific
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>cleaned representation suitable for validation, indexing, and
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>comparisons.
+</span></code></pre></div>
 <table>
 <thead>
 <tr>
